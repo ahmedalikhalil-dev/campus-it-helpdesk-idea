@@ -9,7 +9,7 @@ A simple cloud-based IT helpdesk where campus members can submit and follow up o
 - Each request receives a ticket number and a live status (Open, In Progress, or Resolved) stored in the cloud.
 - IT staff view all open tickets on one shared board, filter by urgency, and assign requests among technicians.
 - Users see status updates directly online when their ticket is picked up or solved, without having to revisit the office.
-- ## Target Users
+## Target Users
 - Undergraduate and postgraduate students facing email, Wi-Fi, or student portal issues.
 - Faculty members and teaching assistants reporting classroom projector or lab PC faults.
 - Campus IT technicians and helpdesk coordinators managing daily support requests.
