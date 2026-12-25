@@ -1,0 +1,3 @@
+# Team Reflection
+
+Working on this mini project helped us see how GitHub organizes team edits instead of sending separate file copies back and forth. Creating the repository, opening Issues, and editing Markdown files directly in the browser were the easiest steps to pick up. The most challenging part at first was getting used to the branch and Pull Request flow, especially remembering to open a Pull Request after committing to a new branch and waiting for a review before merging. Requesting small edits on each other's Pull Requests made it clear why reviews catch details like missing examples or typos before changes reach the main branch. Overall, separating tasks into Issues and branches kept our work organized and easy to track.
